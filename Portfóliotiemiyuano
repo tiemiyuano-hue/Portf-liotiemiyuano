@@ -1,0 +1,378 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alessandra | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }body {
+  background: linear-gradient(180deg, #f8fdff, #e6fbff);
+  color: #1f2d3d;
+  overflow-x: hidden;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 8%;
+  position: sticky;
+  top: 0;
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(12px);
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #46cfd6;
+}
+
+nav a {
+  text-decoration: none;
+  color: #222;
+  margin-left: 24px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #46cfd6;
+}
+
+.hero {
+  min-height: 90vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 60px 8%;
+  gap: 40px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+  color: #46cfd6;
+}
+
+.hero-text p {
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: #46cfd6;
+  color: white;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(70,207,214,0.25);
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.hero-img {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-img img {
+  width: 100%;
+  max-width: 430px;
+  border-radius: 30px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+}
+
+section {
+  padding: 90px 8%;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #46cfd6;
+}
+
+.about-box {
+  background: white;
+  padding: 35px;
+  border-radius: 24px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+  line-height: 1.9;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  margin-bottom: 12px;
+  color: #46cfd6;
+}
+
+.contact {
+  text-align: center;
+  background: white;
+  border-radius: 30px;
+  padding: 50px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+}
+
+.contact p {
+  margin: 12px 0;
+  font-size: 1.05rem;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #666;
+}
+
+@media(max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .hero-text h1 {
+    font-size: 2.2rem;
+  }
+}
+
+  </style>
+</head>
+<body>  <header>
+    <div class="logo">Alessandra ♡</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contato</a>
+    </nav>
+  </header>  <section class="hero">
+    <div class="hero-text">
+      <h1>Oi, eu sou <span>Alessandra</span><br>Alma Sonhadora & Artista Visual 🎀</h1>
+      <p>
+        Eu transformo arte em identidade. Inspirada pelo universo mágico do kawaii,
+        da moda lolita e da estética Hatsune Miku, crio visuais que contam
+        histórias e designs cheios de emoção, delicadeza e personalidade.
+      </p>
+      <a href="#contact" class="btn">Vamos Trabalhar Juntas</a>
+    </div><div class="hero-img">
+</div>
+
+  </section>  <section id="about">
+    <h2 class="title">Sobre Mim</h2>
+    <div class="about-box">
+      <p>
+        Desde sempre fui apaixonada por tudo que envolve beleza, delicadeza e expressão visual.
+        O universo lolita e kawaii não é apenas um estilo para mim — é uma forma de sentir o mundo,
+        de transformar o comum em algo mágico.
+      </p>
+      <br>
+      <p>
+        Meu trabalho mistura arte autoral, ilustração, design e composição estética.
+        Gosto de criar visuais que contam histórias, coordenações que expressam personalidade
+        e projetos que carregam emoção em cada detalhe.
+      </p>
+      <br>
+      <p>
+        Entre laços, rendas, tons suaves e um toque de caos bonito, construo minha própria
+        linguagem visual — onde o romântico encontra o alternativo, e o delicado convive com o intenso.
+      </p>
+      <br>
+      <p>
+        Acredito que criar é dar alma às coisas. E se for para existir,
+        que seja de forma memorável ♡
+      </p>
+    </div>
+  </section>  <section id="services">
+    <h2 class="title">O Que Eu Crio</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Identidade Visual</h3>
+        <p>Branding com essência artística e estética autoral para marcas pessoais e projetos criativos.</p>
+      </div><div class="card">
+    <h3>Ilustração</h3>
+    <p>Arte autoral com visuais delicados, expressivos e sonhadores inspirados no kawaii e estilos alternativos.</p>
+  </div>
+
+  <div class="card">
+    <h3>Styling Criativo</h3>
+    <p>Looks, composições visuais e direção estética com personalidade e narrativa visual.</p>
+  </div>
+</div>
+
+  </section>  <section id="contact">
+    <h2 class="title">Contato</h2>
+    <div class="contact">
+      <form action="mailto:alessandratiemiyuano@gmail.com" method="post" enctype="text/plain" style="margin-top:30px; display:flex; flex-direction:column; gap:15px; max-width:500px; margin-left:auto; margin-right:auto;">
+        <input type="text" name="Nome" placeholder="Seu nome" required style="padding:14px; border:1px solid #dff7fa; border-radius:14px; font-size:1rem;">
+        <input type="email" name="Email" placeholder="Seu e-mail" required style="padding:14px; border:1px solid #dff7fa; border-radius:14px; font-size:1rem;">
+        <textarea name="Mensagem" rows="5" placeholder="Sua mensagem" required style="padding:14px; border:1px solid #dff7fa; border-radius:14px; font-size:1rem; resize:none;"></textarea>
+        <button type="submit" class="btn" style="border:none; cursor:pointer;">Enviar E-mail</button>
+      </form>
+      <p><strong>Instagram:</strong> @tiemiyuanog</p>
+      <p><strong>Email:</strong> alessandratiemiyuano@gmail.com</p>
+      <p><strong>Portfólio Drive:</strong> Seu universo visual, referências e projetos em um só lugar ♡</p>
+      <br>
+      <a href="https://drive.google.com/drive/folders/1JZTrWTfeJEOn3QzLutwMF4qdgfT5tmvY" class="btn" target="_blank">
+        Abrir Pasta do Portfólio
+      </a>
+    </div>
+  </section>  <footer>
+    Feito com amor, renda e um pouco de caos bonito ♡ — Alessandra
+  </footer></body>
+</html>
+body { font-family: 'Poppins', sans-serif; background: #f7fcfc; color: #222; min-height: 100vh; }
+
+header { width: 100%; padding: 24px 6%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.85); backdrop-filter: blur(12px); }
+
+.logo-box { display: flex; gap: 12px; }
+
+.icon-box, .plus-box { width: 52px; height: 52px; border-radius: 18px; display: flex; align-items: center; justify-content: center; font-size: 24px; }
+
+.icon-box { background: #6b7280; color: white; }
+
+.plus-box { background: #8be9ef; }
+
+nav { display: flex; gap: 40px; }
+
+nav a { text-decoration: none; color: #111; font-weight: 600; transition: 0.3s; }
+
+nav a:hover { transform: translateY(-2px); border-bottom: 3px solid #63dbe8; }
+
+.header-buttons { display: flex; gap: 14px; align-items: center; }
+
+.login-btn, .signup-btn { padding: 12px 28px; border-radius: 999px; text-decoration: none; font-weight: 600; }
+
+.login-btn { background: white; border: 2px solid #111; }
+
+.signup-btn { background: #8be9ef; color: #111; }
+
+.hero { width: min(1200px, 92%); margin: 40px auto; background: linear-gradient(to right, #bdf4f6, #77dfe8); border-radius: 32px; padding: 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+
+.subtitle { font-size: 14px; letter-spacing: 2px; text-transform: uppercase; }
+
+.hero h1 { font-size: 72px; margin: 10px 0; }
+
+.hero p { font-size: 18px; line-height: 1.7; max-width: 520px; }
+
+.read-more { display: inline-block; margin-top: 24px; text-decoration: none; color: #111; font-weight: 700; border-bottom: 4px solid #111; }
+
+.hero-image { min-height: 420px; border-radius: 28px; background: rgba(255,255,255,0.4); display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; }
+
+section { width: min(1200px, 92%); margin: auto; padding: 70px 0; }
+
+h2 { font-size: 42px; margin-bottom: 30px; }
+
+.project-grid, .gallery-grid { display: grid; gap: 24px; }
+
+.project-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+
+.gallery-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+
+.project-card, .gallery-item { background: white; min-height: 220px; border-radius: 28px; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 30px rgba(0,0,0,0.05); transition: 0.3s; }
+
+.project-card:hover, .gallery-item:hover { transform: translateY(-6px); }
+
+.portfolio-btn, .email-button { display: inline-block; margin-top: 30px; padding: 16px 32px; border-radius: 20px; background: white; text-decoration: none; color: #111; font-weight: 600; box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+
+.contact p { margin-bottom: 10px; font-size: 18px; }
+
+@media (max-width: 768px) { header { flex-direction: column; gap: 20px; }
+
+nav { flex-wrap: wrap; justify-content: center; gap: 20px; }
+
+.hero { grid-template-columns: 1fr; padding: 32px; }
+
+.hero h1 { font-size: 48px; } }
+.main-hero-image {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 28px;
+  object-fit: cover;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+navLinks.forEach(link => { link.addEventListener('click', function (e) { e.preventDefault();
+
+const targetId = this.getAttribute('href');
+const targetSection = document.querySelector(targetId);
+
+if (targetSection) {
+  targetSection.scrollIntoView({
+    behavior: 'smooth',
+    block: 'start'
+  });
+}
+
+}); });
+
+// Back to top button const backToTop = document.createElement('button'); backToTop.innerText = '🎀 Top'; backToTop.classList.add('back-to-top'); document.body.appendChild(backToTop);
+
+backToTop.style.position = 'fixed'; backToTop.style.bottom = '30px'; backToTop.style.right = '30px'; backToTop.style.padding = '14px 20px'; backToTop.style.border = 'none'; backToTop.style.borderRadius = '20px'; backToTop.style.cursor = 'pointer'; backToTop.style.display = 'none'; backToTop.style.background = '#8be9ef'; backToTop.style.color = '#111'; backToTop.style.fontWeight = '600'; backToTop.style.boxShadow = '0 10px 25px rgba(0,0,0,0.08)'; backToTop.style.zIndex = '999';
+
+window.addEventListener('scroll', () => { if (window.scrollY > 300) { backToTop.style.display = 'block'; } else { backToTop.style.display = 'none'; } });
+
+backToTop.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+// Floating hearts effect function createHeart() { const heart = document.createElement('div'); heart.innerText = '♡'; heart.style.position = 'fixed'; heart.style.left = Math.random() * window.innerWidth + 'px'; heart.style.top = '100%'; heart.style.fontSize = Math.random() * 20 + 16 + 'px'; heart.style.opacity = '0.5'; heart.style.pointerEvents = 'none'; heart.style.zIndex = '1';
+
+document.body.appendChild(heart);
+
+let position = window.innerHeight;
+
+const floatAnimation = setInterval(() => { position -= 2; heart.style.top = position + 'px';
+
+if (position < -50) {
+  clearInterval(floatAnimation);
+  heart.remove();
+}
+
+}, 20); }
+
+setInterval(createHeart, 2500);
+
+// Project cards hover effect const projectCards = document.querySelectorAll('.project-card, .gallery-item');
+
+projectCards.forEach(card => { card.addEventListener('mouseenter', () => { card.style.transform = 'translateY(-8px)'; });
+
+card.addEventListener('mouseleave', () => { card.style.transform = 'translateY(0px)'; }); });
+
+// Email button interaction const emailButton = document.querySelector('.email-button');
+
+if (emailButton) { emailButton.addEventListener('click', () => { alert('Your love letter is ready to be sent ♡'); }); }
